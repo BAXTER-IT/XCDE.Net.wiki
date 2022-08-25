@@ -1,4 +1,5 @@
 
+The Security List message is the response to the Security List Request GET message. It returns the list of securities that matches the criteria you specified in the request.
 
 
 {| class="wikitable" 
