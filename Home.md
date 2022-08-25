@@ -1,4 +1,4 @@
-# ⛓ Crypto-RFQ Ξ Quote driven open source FIX specification
+# SWAP/Lend ☴ Instant Repo trading
 
 ## Introduction
 
