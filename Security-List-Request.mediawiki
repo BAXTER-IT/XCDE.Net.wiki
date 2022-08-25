@@ -99,7 +99,7 @@
 | Use this field to filter for your Quote currency of interest, e.g. all Repo priced in EUR or USDT
 |-
 | style="text-decoration:underline; color:#00E;" | Text
-| Text
+| String
 | 
 | Freeform field to pass any information
 |}
