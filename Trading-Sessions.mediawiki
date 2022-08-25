@@ -1,7 +1,10 @@
+Use this REST call to get details about the current and a few upcoming trading sessions available in SWAP/Lend.
 
+API Key Permission: Read
 
-TradingSessionListRequest
+GET /API/swaplend/marketstructure/TradSessListReq
 
+Request parameters
 
 
 
