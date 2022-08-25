@@ -1,6 +1,5 @@
 
 
-
 {| class="wikitable" 
 |- style="font-weight:bold;"
 ! Field Name
@@ -17,11 +16,6 @@
 | style="font-weight:bold; text-decoration:underline; color:#00E;" | SeqNum
 | ✓
 | Used to identify if receiver missed a message
-|-
-| style="text-decoration:underline; color:#00E;" | PossDupFlag
-| style="font-weight:bold; text-decoration:underline; color:#00E;" | Boolean
-| 
-| Always required for retransmitted messages, whether prompted by the sending system or as the result of a resend request.
 |-
 | style="text-decoration:underline; color:#00E;" | SendingTime
 | style="font-weight:bold; text-decoration:underline; color:#00E;" | UTCTimestamp
