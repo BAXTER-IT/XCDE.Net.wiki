@@ -89,3 +89,13 @@ Request parameters
 | 
 | 1 = Testing or 3 = Production
 |}
+
+
+Response:
+=== Trading Session List ===
+
+The Trading Session List will contain the characteristics of the current and upcoming trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
+
+
+Response format
+
