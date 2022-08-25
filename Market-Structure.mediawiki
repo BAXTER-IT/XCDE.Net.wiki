@@ -42,13 +42,50 @@ GET /API/swaplend/marketstructure/TradSessListReq
 
 
 Request parameters
-
-
-
-
-
-
-
-
-
-TradingSessionList
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| Used to identify if receiver missed a message
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesReqID
+| String
+| ✓
+| Your1234xyzID
+|-
+| style="text-decoration:underline; color:#00E;" | MarketID
+| Exchange
+| 
+| XCDE
+|-
+| style="text-decoration:underline; color:#00E;" | MarketSegmentID
+| String
+| 
+| SWAP/Lend
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesMode
+| int
+| 
+| 1 = Testing or 3 = Production
+|}
