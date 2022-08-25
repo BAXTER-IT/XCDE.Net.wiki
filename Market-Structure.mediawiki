@@ -1,14 +1,7 @@
 __NOTOC__
 
-=== Market Structure ===
-
-Use this REST call to get details about the current and a few upcoming trading sessions available in SWAP/Lend.
-
-API Key Permission: Read
-
-GET /API/swaplend/marketstructure/TradSessListReq
-
-Request parameters
+XCDE Sessions follow the Foreign Exchange global standard for Start and End-of-Day locked to 5pm New York time (always local time, summer and winter).
+The Repo Instruments offered, ID = Intra-day, ON = Overnight, TOD-TOM = Today-Tomorrow for week-ends only and 1w = 1 week, 2w = 2 weeks are maturing on the 5pm New York datelines as follows.
 
 {| class="wikitable" 
 |-
@@ -37,6 +30,18 @@ Request parameters
 | style="font-weight:normal;" | Mon 5pm
 |}
 
+Note that ON (Overnight) on Fridays are a 3-day Repo spanning over the week-end, so is ID = Intraday at any point after Friday 5pm.
+
+=== Trading Session List Request ===
+
+Use this REST call to get details about the current and a few upcoming trading sessions available in SWAP/Lend.
+
+API Key Permission: Read
+
+GET /API/swaplend/marketstructure/TradSessListReq
+
+
+Request parameters
 
 
 
