@@ -1,0 +1,120 @@
+
+
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! FIELD NAME
+! FIXML
+! REQ'D
+! COMMENTS
+|-
+| 
+| 
+| Y
+| MsgType = x
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityReqID
+| @ReqID
+| Y
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityListRequestType
+| @ListReqTyp
+| Y
+| Type of Security List Request (x) being made
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityListID
+| @ListID
+| N
+| Identifies a specific list
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityListType
+| @ListTyp
+| N
+| Indentifies a list type
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityListTypeSource
+| @LstTypSrc
+| N
+| Identifies the source a list type
+|-
+| style="text-decoration:underline; color:#00E;" | MarketID
+| @MktID
+| N
+| Identifies the market which lists and trades the instrument.
+|-
+| style="text-decoration:underline; color:#00E;" | MarketSegmentID
+| @MktSegID
+| N
+| Identifies the segment of the market to which the specify trading rules and listing rules apply. The segment may indicate the venue, whether retail or wholesale, or even segregation by nationality.
+|-
+| 
+| 
+| N
+| Insert here the set of "Instrument" fields defined in "Common Components of Application Messages" of the requested Security
+|-
+| 
+| 
+| N
+| Insert here the set of "InstrumentExtension" fields defined in "Common Components of Application Messages".
+|-
+| 
+| 
+| N
+| Insert here the set of "FinancingDetails" fields defined in "Common Components of Application Messages".
+|-
+| 
+| 
+| N
+| Number of underlyings.
+|-
+| 
+| 
+| N
+| Number of legs that make up the Security
+|-
+| style="text-decoration:underline; color:#00E;" | Currency
+| @Ccy
+| N
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| @Txt
+| N
+| Comment, instructions, or other identifying information.
+|-
+| style="text-decoration:underline; color:#00E;" | EncodedTextLen
+| @EncTxtLen
+| C
+| Must be set if EncodedText (355) field is specified and must immediately precede it.
+|-
+| style="text-decoration:underline; color:#00E;" | EncodedText
+| @EncTxt
+| C
+| Encoded (non-ASCII characters) representation of the Text (58) field in the encoded format specified via the MessageEncoding (347) field.
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionID
+| @SesID
+| N
+| Optional Trading Session Identifier to specify a particular trading session for which you want to obtain a list of securities that are tradeable.
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionSubID
+| @SesSub
+| N
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | SubscriptionRequestType
+| @SubReqTyp
+| N
+| Subscribe or unsubscribe for security status to security specified in request.
+|-
+| 
+| 
+| N
+| 
+|-
+| 
+| 
+| Y
+| 
+|}
