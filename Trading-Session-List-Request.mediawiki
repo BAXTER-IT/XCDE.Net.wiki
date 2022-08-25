@@ -16,7 +16,7 @@
 | style="text-decoration:underline; color:#00E;" | TradSesReqID
 | String
 | ✓
-| 
+| Your1234xyzID
 |-
 | style="text-decoration:underline; color:#00E;" | MarketID
 | Exchange
@@ -28,28 +28,8 @@
 | 
 | SWAP/Lend
 |-
-| style="text-decoration:underline; color:#00E;" | TradingSessionID
-| String
-| 
-| 
-|-
-| style="text-decoration:underline; color:#00E;" | TradingSessionSubID
-| String
-| 
-| 
-|-
-| style="text-decoration:underline; color:#00E;" | TradSesMethod
-| int
-| 
-| Method of Trading
-|-
 | style="text-decoration:underline; color:#00E;" | TradSesMode
 | int
 | 
-| Trading Session Mode
-|-
-| style="text-decoration:underline; color:#00E;" | SubscriptionRequestType
-| char
-| ✓
-| Only supported value:<br />0 = Snapshot
+| 1 = Testing or 3 = Production
 |}
