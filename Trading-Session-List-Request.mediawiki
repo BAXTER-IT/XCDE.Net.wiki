@@ -4,14 +4,24 @@
 {| class="wikitable" 
 |- style="font-weight:bold;"
 ! Field Name
-! Data Type
+! Format
 ! Req'd
 ! Comments
 |-
-| style="font-weight:bold; text-decoration:underline; color:#00E;" | StandardHeader
-| BaseHeader
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | String
 | ✓
-| MsgType = BI
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| Used to identify if receiver missed a message
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
 |-
 | style="text-decoration:underline; color:#00E;" | TradSesReqID
 | String
@@ -32,4 +42,9 @@
 | int
 | 
 | 1 = Testing or 3 = Production
+|-
+| 
+| 
+| 
+| 
 |}
