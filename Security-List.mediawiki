@@ -1,0 +1,275 @@
+
+
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| Incremental number used to identify if receiver missed a message
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityReportID
+| Int
+| 
+| Unique identifyer
+|-
+| style="text-decoration:underline; color:#00E;" | ClearingBusinessDate
+| LocalMktDate
+| 
+| E.g: 20220818
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityListDesc
+| String
+| 
+| All SWAP/Lend traded Instruments with BTC/USD as underlying
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityRequestResult
+| Int
+| 
+| 0 = Valid request; 1 = Invalid or unsupported request; 2 = No instruments found that match
+|-
+| style="text-decoration:underline; color:#00E;" | TransactTime
+| UTCTimestamp
+| 
+| 20220818-14:18:21.123
+|-
+| style="text-decoration:underline; color:#00E;" | TotNoRelatedSym
+| Int
+| 
+| Total number of Instruments being returned for this request.
+|-
+| style="text-decoration:underline; color:#00E;" | MarketID
+| Exchange
+| 
+| XCDE
+|-
+| style="text-decoration:underline; color:#00E;" | MarketSegmentID
+| String
+| 
+| SWAP/Lend
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | SecListGrp
+| 
+| 
+| Repeating group
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoRelatedSym
+| Int
+| 
+| Number of Instrument in that response
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | Instrument
+| 
+| 
+| Repeating group
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/USD-ID-R
+|-
+| style="text-decoration:underline; color:#00E;" | Product
+| Int
+| 
+| 13 = Financing (Repo is a financing product)
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityGroup
+| String
+| 
+| ID = Intra-day; ON = Overnight; TOD-TOM = Today + 1 day during week-end; 1w or 2w = 1 week or 2 weeks
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityType
+| String
+| 
+| REPO
+|-
+| style="text-decoration:underline; color:#00E;" | MaturityDate
+| LocalMktDate
+| 
+| 20220822 (Settle date of Far_Leg)
+|-
+| style="text-decoration:underline; color:#00E;" | MaturityTime
+| TZTimeOnly
+| 
+| 20220822-17:00-05 (for 5pm NY on Aug22)
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityStatus
+| String
+| 
+| 1 = Active; 2 = Inactive
+|-
+| style="text-decoration:underline; color:#00E;" | MinPriceIncrement
+| Float
+| 
+| 0.01
+|-
+| style="text-decoration:underline; color:#00E;" | SettlMethod
+| Char
+| 
+| P = Physical settlement required
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityDesc
+| String
+| 
+| BTC/USD Intra-day Repo
+|-
+| style="text-decoration:underline; color:#00E;" | DeliveryType
+| Int
+| 
+| 0 = "Versus Payment": Deliver (if sell) or Receive (if buy) vs. (against) Payment
+|-
+| style="text-decoration:underline; color:#00E;" | ExpirationCycle
+| Int
+| 
+| 0 = Expire on trading session close
+|-
+| style="text-decoration:underline; color:#00E;" | MinTradeVol
+| Qty
+| 
+| E.g: 1 = minimum order quantity that can be submitted
+|-
+| style="text-decoration:underline; color:#00E;" | PriceType
+| Int
+| 
+| 6 = Spread
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UndInstrmtGrp
+| 
+| 
+| 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UnderlyingInstrument
+| 
+| 
+| Must be provided if Number of underlyings > 0
+|-
+| style="text-decoration:underline; color:#00E;" | UnderlyingSymbol
+| String
+| 
+| BTC/USD
+|-
+| style="text-decoration:underline; color:#00E;" | UnderlyingProduct
+| Int
+| 
+| 100 = CRYPTO (not yet a FIX Protocol standard value)
+|-
+| style="text-decoration:underline; color:#00E;" | UnderlyingSecurityType
+| String
+| 
+| CRYPTOCASH
+|-
+| style="text-decoration:underline; color:#00E;" | UnderlyingSecurityDesc
+| String
+| 
+| BTC/USD Cash
+|-
+| style="text-decoration:underline; color:#00E;" | Currency
+| 
+| 
+| USD = the currency this Repo is priced in
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | InstrmtLegSecListGrp
+| 
+| 
+| 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoLegs
+| 
+| 
+| 2 (always 2 for a Repo)
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | InstrumentLeg
+| 
+| 
+| Description of the first leg of this Repo
+|-
+| style="text-decoration:underline; color:#00E;" | LegSymbol
+| String
+| 
+| BTC/USD-CASH
+|-
+| style="text-decoration:underline; color:#00E;" | LegSecurityDesc
+| String
+| 
+| BTC/USD Cash
+|-
+| style="text-decoration:underline; color:#00E;" | LegRatioQty
+| Float
+| 
+| 1
+|-
+| style="text-decoration:underline; color:#00E;" | LegSide
+| Int
+| 
+| 2 = SELL
+|-
+| style="text-decoration:underline; color:#00E;" | LegCurrency
+| Currency
+| 
+| USD
+|-
+| style="text-decoration:underline; color:#00E;" | LegSettlType
+| Char
+| 
+| 1 = Cash (immediate settlement)
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | InstrumentLeg
+| 
+| 
+| Description of the second leg of this Repo
+|-
+| style="text-decoration:underline; color:#00E;" | LegSymbol
+| String
+| 
+| BTC/USD-Spot
+|-
+| style="text-decoration:underline; color:#00E;" | LegSecurityDesc
+| String
+| 
+| BTC/USD Spot
+|-
+| style="text-decoration:underline; color:#00E;" | LegRatioQty
+| Float
+| 
+| 1
+|-
+| style="text-decoration:underline; color:#00E;" | LegSide
+| Int
+| 
+| 1 = BUY
+|-
+| style="text-decoration:underline; color:#00E;" | LegCurrency
+| Currency
+| 
+| USD
+|-
+| style="text-decoration:underline; color:#00E;" | LegSettlType
+| Char
+| 
+| 0 = Spot (regular End-of-Day settlement)
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| Comment, instructions, or other identifying information.
+|}
