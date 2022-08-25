@@ -23,6 +23,11 @@
 | ✓
 | Time of sending this message
 |-
+| 
+| 
+| 
+| 
+|-
 | style="text-decoration:underline; color:#00E;" | TradSesReqID
 | String
 | ✓
@@ -42,9 +47,4 @@
 | int
 | 
 | 1 = Testing or 3 = Production
-|-
-| 
-| 
-| 
-| 
 |}
