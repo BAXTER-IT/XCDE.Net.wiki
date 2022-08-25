@@ -1,3 +1,7 @@
+__NOTOC__
+
+=== Market Structure ===
+
 Use this REST call to get details about the current and a few upcoming trading sessions available in SWAP/Lend.
 
 API Key Permission: Read
