@@ -90,12 +90,13 @@ Request parameters
 | 1 = Testing or 3 = Production
 |}
 
+The request will result in a weekly list of trading sessions with attributes like trading method, start and end times plus other information like supported Order Types, Matching Rules etc.
 
-Response:
+
+Synchronous Response:
 === Trading Session List ===
 
-The Trading Session List will contain the characteristics of the current and upcoming trading sessions and their state. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
+A Trading Session List message will be returned as a synchronous response, containing the characteristics of the current and a few upcoming trading sessions with their state and various useful information. It will echo the TradSesReqID value from the Trading Session List Request it is responding to.
 
 
 Response format
-
