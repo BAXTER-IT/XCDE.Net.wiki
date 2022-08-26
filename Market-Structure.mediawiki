@@ -52,7 +52,7 @@ Request parameters
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="font-weight:bold; text-decoration:underline; color:#00E;" | String
 | ✓
-| Identifies the message type
+| MsgType = BI
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="font-weight:bold; text-decoration:underline; color:#00E;" | SeqNum
