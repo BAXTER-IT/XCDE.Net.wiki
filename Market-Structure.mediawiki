@@ -45,7 +45,7 @@ Request parameters
 {| class="wikitable" 
 |- style="font-weight:bold;"
 ! Field Name
-! Format
+! style="text-decoration:underline; color:#00E;" | Format
 ! Req'd
 ! Comments
 |-
@@ -57,7 +57,7 @@ Request parameters
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="font-weight:bold; text-decoration:underline; color:#00E;" | SeqNum
 | ✓
-| Used to identify if receiver missed a message
+| Incremental number used to identify if receiver missed a message
 |-
 | style="text-decoration:underline; color:#00E;" | SendingTime
 | style="font-weight:bold; text-decoration:underline; color:#00E;" | UTCTimestamp
@@ -72,7 +72,7 @@ Request parameters
 | style="text-decoration:underline; color:#00E;" | TradSesReqID
 | String
 | ✓
-| Your1234xyzID
+| User generated, must be a unique ID
 |-
 | style="text-decoration:underline; color:#00E;" | MarketID
 | Exchange
@@ -84,12 +84,16 @@ Request parameters
 | 
 | SWAP/Lend
 |-
-| style="text-decoration:underline; color:#00E;" | TradSesMode
-| int
+| style="text-decoration:underline; color:#00E;" | TradingSessionID
+| String
 | 
-| 1 = Testing or 3 = Production
+| If message is intended to determine the status of a Trading Session
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesMode
+| Int
+| 
+| Supported Session Modes:<br />1 = Testing<br />3 = Production
 |}
-
 The request will result in a weekly list of trading sessions with attributes like trading method, start and end times plus other information like supported Order Types, Matching Rules etc.
 
 
