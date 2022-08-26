@@ -104,3 +104,150 @@ A Trading Session List message will be returned as a synchronous response, conta
 
 
 Response format
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesReqID
+| String
+| 
+| Provided for a response to a specific Trading Session List Request message (snapshot).
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | TrdSessLstGrp
+| 
+| ✓
+| 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoTradingSessions
+| NumInGroup
+| ✓
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionID
+| String
+| ✓
+| Identifier for Trading Session
+|-
+| style="text-decoration:underline; color:#00E;" | MarketID
+| Exchange
+| 
+| XCDE
+|-
+| style="text-decoration:underline; color:#00E;" | MarketSegmentID
+| String
+| 
+| SWAP/Lend
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionDesc
+| String
+| 
+| Description like “Tuesday 23rd August 2022”
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesStatus
+| Int
+| ✓
+| State of trading session:<br />0 = Unknown<br />1 = Halted<br />2 = Open<br />3 = Closed<br />6 = Request Rejected
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesStatusRejReason
+| Int
+| 
+| If TradSesStatus = "Request Rejected"<br />1 = Unknown or invalid TradingSessionID<br />99 = Other
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesStartTime
+| UTCTimestamp
+| 
+| Starting time of trading session
+|-
+| style="text-decoration:underline; color:#00E;" | TradSesEndTime
+| UTCTimestamp
+| 
+| End time of trading session
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | TradingSessionRules
+| 
+| 
+| Information about SWAP/Lend "TradingSessionRules"
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | OrdTypeRules
+| 
+| 
+| Order types valid for trading
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoOrdTypeRules
+| NumInGroup
+| 
+| 1
+|-
+| style="text-decoration:underline; color:#00E;" | OrdType
+| Char
+| 
+| 2 = Limit only supported
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | TimeInForceRules
+| 
+| 
+| specifies the time in force rules that are valid for trading. The scope of the rule is determined by the context in which the component is used. In this case, the scope is trading session
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoTimeInForceRules
+| NumInGroup
+| 
+| Number of time in force techniques
+|-
+| style="text-decoration:underline; color:#00E;" | TimeInForce
+| Char
+| 
+| Supported values:<br />0 =Day (or session)<br />1 =Good Till Cancel (GTC)<br />3 =Immediate Or Cancel (IOC)<br />4 =Fill Or Kill (FOK)<br />6 =Good Till Date (GTD)
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | MarketDataFeedTypes
+| 
+| 
+| Available market data feed
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoMDFeedTypes
+| NumInGroup
+| 
+| 1
+|-
+| style="text-decoration:underline; color:#00E;" | MarketDepth
+| Int
+| 
+| Depth of book supported:<br />0 = full book depth<br />1 = top of book
+|-
+| style="text-decoration:underline; color:#00E;" | MDBookType
+| Int
+| 
+| Type of book supported:<br />2 = Price Depth (as opposed to Order depth)
+|-
+| style="text-decoration:underline; color:#00E;" | TransactTime
+| UTCTimestamp
+| 
+| 20220825-11:42:74.283
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| Happy trading !
+|}
