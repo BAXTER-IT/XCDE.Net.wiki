@@ -1,3 +1,16 @@
+Use this section to get a list of all tradable intruments in SWAP/Lend.The currency pairs, tenors and delivery details about instruments are returned synchronously for a properly formed REST request.
+
+=== Security List Request ===
+
+
+
+
+
+
+
+
+
+
 
 The Security List message is the response to the Security List Request GET message. It returns the list of securities that matches the criteria you specified in the request.
 
