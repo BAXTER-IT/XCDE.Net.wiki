@@ -140,3 +140,55 @@
 | 
 | E.g. EUR → Use this field to filter for the Quote (P&L) currency of your choice
 |}
+
+
+=== Market Data Request Reject ===
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | MDReqID
+| String
+| ✓
+| Must refer to the MDReqID of the request.
+|-
+| style="text-decoration:underline; color:#00E;" | MDReqRejReason
+| Char
+| 
+| Possible reasons:<br />0 = Unknown symbol<br />1 =Duplicate MDReqID<br />4 =Unsupported SubscriptionRequestType<br />5 =Unsupported MarketDepth<br />6 =Unsupported MDUpdateType<br />8 =Unsupported MDEntryType
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | MDRjctGrp
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| 
+|}
+
