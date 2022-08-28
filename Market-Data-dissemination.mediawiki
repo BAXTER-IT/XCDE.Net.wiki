@@ -113,7 +113,7 @@
 | style="text-decoration:underline; color:#00E;" | SecurityTradingStatus
 | Int
 | 
-| Supported values:<br />2 =Trading halt<br />3 =Resume<br />18 = Not available for trading (end of session)<br />20 = Unknown or Invalid<br />23 = Fast Market
+| Supported values:<br />2 = Trading halt<br />3 = Resume<br />18 = Not available for trading (end of session)<br />20 = Unknown or Invalid<br />23 = Fast Market
 |-
 | style="text-decoration:underline; color:#00E;" | HaltReason
 | Int
