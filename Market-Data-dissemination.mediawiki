@@ -138,10 +138,168 @@
 | style="text-decoration:underline; color:#00E;" | MDEntrySpotRate
 | 
 | 
-| Reference price that would be fised for Near_Leg at the time
+| For Bid, Offer and Last, reference price for Near_Leg at the time
 |}
 
-
 === Market Data Incremental Refresh ===
+
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | MDBookType
+| Int
+| 
+| Type of book (supported):<br />1 = Top of Book<br />2 = Price Depth
+|-
+| style="text-decoration:underline; color:#00E;" | TradeDate
+| LocalMktDate
+| 
+| Trading Date in NY local time
+|-
+| style="text-decoration:underline; color:#00E;" | MDReqID
+| 
+| 
+| Echoes back the MDReqID
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | MDIncGrp
+| 
+| ✓
+| 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoMDEntries
+| Int
+| ✓
+| Number of entries following.
+|-
+| style="text-decoration:underline; color:#00E;" | MDUpdateAction
+| Char
+| ✓
+| Any supporrted:<br />0 = New<br />1 = Change<br />2 = Delete
+|-
+| style="text-decoration:underline; color:#00E;" | MarketDepth
+| Int
+| 
+| Can be used to define the current depth of the book.
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryType
+| Char
+| 
+| Conditionally required if MDUpdateAction = New(0). Cannot be changed.
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryID
+| String
+| 
+| Unique among currently active entries if MDUpdateAction = New (0).<br />Same as a previous MDEntryID if MDUpdateAction = Delete (2).<br />Same as a previous MDEntryID if MDUpdateAction = Change (1) and MDEntryRefID is not specified.<br />Unique among currently active entries if MDUpdateAction = Change(1) and MDEntryRefID is specified..
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryRefID
+| String
+| 
+| If MDUpdateAction = Change(1), this refers to a previous MDEntryID.
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | Instrument
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/USD-ON-R
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryPx
+| Price
+| 
+| -1.74
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntrySize
+| Qty
+| 
+| 150.1234
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryDate
+| UTCDateOnly
+| 
+| 20220826
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryTime
+| UTCTimeOnly
+| 
+| 16:44:21.12
+|-
+| style="text-decoration:underline; color:#00E;" | TickDirection
+| Char
+| 
+| Direction of the "tick":<br />0 = Plus Tick<br />1 = Zero-Plus Tick (Zero after a Plus)<br />2 = Minus Tick<br />3 = Zero-Minus Tick (Zero after a Minus)
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionID
+| String
+| 
+| 20220826
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityTradingStatus
+| Int
+| 
+| 2 =Trading halt<br />3 =Resume<br />18 = Not available for trading (end of session)<br />20 = Unknown or Invalid<br />23 = Fast Market
+|-
+| style="text-decoration:underline; color:#00E;" | HaltReason
+| Int
+| 
+| Only if Instrument is halted, with possible reasons:<br />1 = Order Influx<br />5 = Equipment Changeover
+|-
+| style="text-decoration:underline; color:#00E;" | NumberOfOrders
+| Int
+| 
+| Number of individual orders making up an MDEntry Bid or Offer
+|-
+| style="text-decoration:underline; color:#00E;" | NetChgPrevDay
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| 
+| 
+| Text to describe the Market Data Entry. Part of repeating group.
+|-
+| style="text-decoration:underline; color:#00E;" | MDPriceLevel
+| 
+| 
+| Display position of Bid or Offer, numbered from most competitive to least competitive, per market side, beginning with 1
+|-
+| style="text-decoration:underline; color:#00E;" | TransactTime
+| 
+| 
+| Used to specify the time of matching of a “Last”.
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntrySpotRate
+| 
+| 
+| For Bid, Offer and Last, reference price for Near_Leg at the time
+|}
 
 
