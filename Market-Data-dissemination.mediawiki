@@ -3,8 +3,178 @@
 
 === Market Data Snapshot Full Refresh ===
 
-
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+! style="font-weight:normal;" | 
+! style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | TotNumReports
+| Int
+| 
+| Total number or reports returned in response to a request.
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDReportID
+| Int
+| 
+| Unique indentifier for Market Data Report
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | ClearingBusinessDate
+| LocalMktDate
+| 
+| 20220826 with date changing at 5pm NY
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MarketDepth
+| Int
+| 
+| 0 = full book depth<br />1 = top of book
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | TradeDate
+| LocalMktDate
+| 
+| Used to specify the trading date (in local NY calendar date)
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDReqID
+| String
+| 
+| Will echo back the Market Data Request ID.
+| colspan="2" | 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | Instrument
+| style="font-weight:bold;" | 
+| 
+| 
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/USD-1w-R for the 1 week BTC/USD Repo
+| colspan="2" | 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | MDFullGrp
+| style="font-weight:bold;" | 
+| 
+| Number of entries following.
+| colspan="2" | 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoMDEntries
+| style="font-weight:bold;" | 
+| 
+| Number of entries following.
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryType
+| Char
+| 
+| Any of the supported fields:<br />0 = Bid<br />1 = Offer<br />2 = Trade<br />7 = Trading Session High Price<br />8 = Trading Session Low Price<br />B = Trade Volume<br />N = Session High Bid<br />O = Session Low Offer
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryPx
+| Price
+| 
+| 2.47 → this is the Swap price with full precision
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntrySize
+| Qty
+| 
+| Required if MDEntryType = Bid(0), Offer(1), Trade(2) ), Trade Volume (B), or Open Interest©
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryDate
+| UTCDateOnly
+| 
+| 20220826 with date changing at 00:00
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryTime
+| UTCTimeOnly
+| 
+| HH:MM:SS.sss
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionID
+| String
+| 
+| E.g. 20220826
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityTradingStatus
+| Int
+| 
+| Supported values:<br />2 =Trading halt<br />3 =Resume<br />18 = Not available for trading (end of session)<br />20 = Unknown or Invalid<br />23 = Fast Market
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | HaltReason
+| Int
+| 
+| Only if Instrument is halted, with possible reasons:<br />1 = Order Influx<br />5 = Equipment Changeover
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | NumberOfOrders
+| Int
+| 
+| In an Aggregated Book, used to show how many individual orders make up an MDEntry
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| Text to describe the Market Data Entry. Part of repeating group.
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDPriceLevel
+| Int
+| 
+| Display position of a bid or offer, numbered from most competitive to least competitive, per market side, beginning with 1
+| colspan="2" | 
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntrySpotRate
+| 
+| 
+| Reference price that would be fised for Near_Leg at the time
+| colspan="2" | 
+|}
 
 
 
 === Market Data Incremental Refresh ===
+
+
