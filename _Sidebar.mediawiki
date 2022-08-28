@@ -10,7 +10,7 @@ SWAP/Lend ☴ Instant Repo trading  REST/Websocket Specification
 
 # [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data Market Data]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data#market-data-request Market Data Request]
-#** MarketDataRequestReject
+#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data#market-data-request-reject Market Data Request Reject]
 #** MarketDataIncrementalRefresh
 #** MarketDataSnapshotFullRefresh
 
