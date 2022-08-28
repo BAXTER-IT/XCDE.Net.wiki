@@ -83,7 +83,7 @@
 | style="text-decoration:underline; color:#00E;" | MDEntryType
 | Char
 | 
-| Any of the supported fields:<br />0 = Bid<br />1 = Offer<br />2 = Trade<br />7 = Trading Session High Price<br />8 = Trading Session Low Price<br />B = Trade Volume<br />N = Session High Bid<br />O = Session Low Offer
+| Any of the supported fields:<br />0 = Bid<br />1 = Offer<br />2 = Trade<br />7 = Trading Session High Price<br />8 = Trading Session Low Price<br />N = Session High Bid<br />O = Session Low Offer
 |-
 | style="text-decoration:underline; color:#00E;" | MDEntryPx
 | Price
@@ -93,7 +93,7 @@
 | style="text-decoration:underline; color:#00E;" | MDEntrySize
 | Qty
 | 
-| Required if MDEntryType = Bid(0), Offer(1), Trade(2) ), Trade Volume (B), or Open Interest©
+| Required if MDEntryType = Bid(0), Offer(1), Trade(2) )
 |-
 | style="text-decoration:underline; color:#00E;" | MDEntryDate
 | UTCDateOnly
