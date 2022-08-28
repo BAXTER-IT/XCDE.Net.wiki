@@ -1,4 +1,140 @@
 
 
 
-=== Security List Request ===
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| 
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | MDReqID
+| String
+| ✓
+| Must be unique, or the ID of previous Market Data Request to disable if SubscriptionRequestType = Disable previous Snapshot + Updates Request (2).
+|-
+| style="text-decoration:underline; color:#00E;" | SubscriptionRequestType
+| Char
+| ✓
+| Either to requerst a snapshot for current market or subscribe for streaming updates. Unsubscribe will cancel any future updates.<br />0 = Snapshot<br />1 = Snapshot + Updates (Subscribe)<br />2 = Disable previous Snapshot + Update Request (Unsubscribe)
+|-
+| style="text-decoration:underline; color:#00E;" | MarketDepth
+| Int
+| ✓
+| 0 = full book depth<br />1 = top of book
+|-
+| style="text-decoration:underline; color:#00E;" | MDUpdateType
+| Int
+| 
+| Required if SubscriptionRequestType = Snapshot + Updates (1). Supported values:<br />0 = Full refresh (only available for Top of Book)<br />1 = Incremental refresh
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | MDReqGrp
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | 
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | NoMDEntryTypes
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | Number of MDEntryType fields requested.
+|-
+| style="text-decoration:underline; color:#00E;" | MDEntryType
+| Char
+| ✓
+| List of Market Data Entries subcribed. Supported values:<br />0 = Bid<br />1 = Offer<br />2 = Trade<br />7 = Trading Session High Price<br />8 = Trading Session Low Price<br />N = Session High Bid<br />O = Session Low Offer
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | InstrmtMDReqGrp
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | 
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | NoRelatedSym
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | Number of symbols (instruments) requested.
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | Instrument
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | Insert here the set of "Instrument" (symbology) fields defined in "Common Components of Application Messages"
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/USD-ON-R to get data on this specific Instrument
+|-
+| style="text-decoration:underline; color:#00E;" | Product
+| Int
+| 
+| 13 = FINANCING (Product or SecurityType will return ALL Repo)
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityGroup
+| String
+| 
+| E.g. 1w to subscribe to the Market Data of all the 1 week Repo Instruments. Supported values:<br />ID = Intra-day<br />ON = Overnight in the week, over week-end on Fridays<br />TOD-TOM = Today-Tomorrow during week-ends<br />1w and 2w = 1 week, 2 weeks
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityType
+| String
+| 
+| REPO
+|-
+| style="text-decoration:underline; color:#00E;" | MaturityDate
+| LocalMktDate
+| 
+| Use this field to get all Market Data for REPO instruments whose Far_Leg delivery is on this date
+|-
+| style="text-decoration:underline; color:#00E;" | SecurityStatus
+| String
+| 
+| E.g. 1 = Active to get all Active REPO traded in SWAP/Lend, or 2 = Inactive
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UndInstrmtGrp
+| 
+| 
+| 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoUnderlyings
+| 
+| 
+| 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | UnderlyingInstrument
+| 
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | UnderlyingSymbol
+| String
+| 
+| E.g. BTC/USD this is the best and recommended field to simply filter for all Repo of this currency pair.
+|-
+| style="text-decoration:underline; color:#00E;" | UnderlyingCurrency
+| Currency
+| 
+| E.g. ADA → Use this field to filter for either Base or Quote currency of interest
+|-
+| style="text-decoration:underline; color:#00E;" | Currency
+| Currency
+| 
+| E.g. EUR → Use this field to filter for the Quote (P&L) currency of your choice
+|}
