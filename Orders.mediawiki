@@ -70,7 +70,7 @@
 | In combination to MinQty to avoid uneconomicaly small executions
 |-
 | style="text-decoration:underline; color:#00E;" | Side
-| 
+| Char
 | ✓
 | Identifies Near_Leg direction for Base currency.<br />F = Lend (a.k.a repo Bid price)<br />G = Borrow (a.k.a. Repo Offer price)
 |- style="font-weight:bold;"
@@ -80,7 +80,7 @@
 | style="font-weight:normal;" | 
 |-
 | style="text-decoration:underline; color:#00E;" | Symbol
-| 
+| String
 | 
 | BTC/USD-ID-R
 |- style="font-weight:bold;"
@@ -90,7 +90,7 @@
 | style="font-weight:normal;" | Repeating group
 |- style="font-weight:bold;"
 | style="text-decoration:underline; color:#00E;" | NoLegs
-| 
+| NumInGroup
 | style="font-weight:normal;" | 
 | style="font-weight:normal;" | Number of legs, always 2 for Repo
 |- style="font-weight:bold;"
@@ -209,5 +209,4 @@
 | 
 | Free form field for non essential information
 |}
-
 
