@@ -29,27 +29,27 @@
 | colspan="4" | 
 |-
 | style="text-decoration:underline; color:#00E;" | OrderID
-| 
+| String
 | 
 | Identifyer as provided by XCDE in most recent ExecReport
 |-
 | style="text-decoration:underline; color:#00E;" | ClOrdID
-| 
+| String
 | 
 | User generated Unique identifier of this status request
 |-
 | style="text-decoration:underline; color:#00E;" | ClOrdLinkID
-| 
+| String
 | 
 | In case of grouping of Orders e.g. with OCAO
 |-
 | style="text-decoration:underline; color:#00E;" | OrdStatusReqID
-| 
+| String
 | 
 | User generated, to uniquely identify this Status Request message. Echoed back on Execution Report if provided.
 |-
 | style="text-decoration:underline; color:#00E;" | Account
-| 
+| String
 | 
 | User account as defined by XCDE
 |- style="font-weight:bold;"
@@ -64,7 +64,7 @@
 | BTC/USD-1w-R effectively required
 |-
 | style="text-decoration:underline; color:#00E;" | Side
-| 
+| Char
 | ✓
 | Identifies Near_Leg direction for Base currency.<br />F = Lend (a.k.a repo Bid price)<br />G = Borrow (a.k.a. Repo Offer price)
 |}
