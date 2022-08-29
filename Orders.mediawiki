@@ -12,7 +12,7 @@
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| Identifies the message type
+| AB
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
@@ -224,7 +224,7 @@
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| Identifies the message type
+| AC
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
