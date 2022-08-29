@@ -92,4 +92,80 @@
 === Order Cancel Request Reject ===
 
 
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| colspan="4" | 
+|-
+| style="text-decoration:underline; color:#00E;" | OrderID
+| String
+| ✓
+| Assigned by XCDE for this message. If CxlRejReason = "Unknown order", specify "NONE".
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdID
+| String
+| ✓
+| User generated Unique identifier of this replacement order
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdLinkID
+| String
+| 
+| In case of grouping of Orders e.g. with OCAO
+|-
+| style="text-decoration:underline; color:#00E;" | OrigClOrdID
+| String
+| 
+| ClOrdID(11) which could not be canceled/replaced. This is of the previously accepted order (NOT the initial order of the day).
+|-
+| style="text-decoration:underline; color:#00E;" | OrdStatus
+| Char
+| ✓
+| OrdStatus value after this cancel reject is applied.<br />If CxlRejReason = "Unknown Order", will be “Rejected”. Possible values:<br />1 =Partially filled<br />2 = Filled<br />4 = Canceled<br />8 = Rejected<br />C = Expired
+|-
+| style="text-decoration:underline; color:#00E;" | Account
+| String
+| 
+| User account as defined by XCDE
+|-
+| style="text-decoration:underline; color:#00E;" | TransactTime
+| UTCTimestamp
+| 
+| Time of creation of this reject message
+|-
+| style="text-decoration:underline; color:#00E;" | CxlRejResponseTo
+| Char
+| ✓
+| Identifies which cancel type this reject responds to:<br />1 = Cancel request<br />2 = Cancel/replace request
+|-
+| style="text-decoration:underline; color:#00E;" | CxlRejReason
+| Int
+| 
+| Possible values:<br />0 = Too late to cancel<br />1 = Unknown order<br />3 = Order already in Pending Cancel or Pending Replace status<br />4 = Unable to process Order Mass Cancel Request<br />6 = Duplicate ClOrdID (11) received<br />99 = Other
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| Unessential freeform field to post information
+|}
+
+
 
