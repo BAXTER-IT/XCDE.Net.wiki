@@ -15,7 +15,7 @@ SWAP/Lend ☴ Instant Repo trading  REST/Websocket Specification
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data-2#market-data-incremental-refresh Market Data Incrementa lRefresh]
 
 # [https://github.com/BAXTER-IT/XCDE.Net/wiki/Orders Orders]
-#* NewOrderMultileg
+#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Orders#new-order-multileg New Order Multileg]
 #* MultilegOrderCancelReplace
 #* OrderCancelRequest
 #** OrderCancelReject
