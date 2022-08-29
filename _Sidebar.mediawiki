@@ -18,7 +18,7 @@ SWAP/Lend ☴ Instant Repo trading  REST/Websocket Specification
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Orders#new-order-multileg New Order Multileg]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Orders#multileg-order-cancel-replace Multileg Order Cancel-Replace]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Cancelling-Orders#order-cancel-request Order Cancel Request]
-#* OrderCancelReject
+#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Cancelling-Orders#order-cancel-request-reject Order Cancel Reject]
 #* OrderStatusRequest
 #* ExecutionReport
 #* ExecutionAcknowledgement
