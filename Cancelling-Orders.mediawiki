@@ -3,7 +3,90 @@
 
 === Order Cancel Request ===
 
-
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| colspan="4" | 
+|-
+| style="text-decoration:underline; color:#00E;" | OrigClOrdID
+| String
+| 
+| User generated last ClOrdID representing this Order
+|-
+| style="text-decoration:underline; color:#00E;" | OrderID
+| String
+| 
+| Identifyer as provided by XCDE in most recent ExecReport
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdID
+| String
+| ✓
+| User generated Unique identifier of this replacement order
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdLinkID
+| String
+| 
+| In case of grouping of Orders e.g. with OCAO
+|-
+| style="text-decoration:underline; color:#00E;" | Account
+| String
+| 
+| 
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | Instrument
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | Insert here the set of "Instrument" (symbology) fields defined in "Common Components of Application Messages"
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/USD-ON-R
+|-
+| style="text-decoration:underline; color:#00E;" | Side
+| Char
+| ✓
+| Identifies Near_Leg direction for Base currency.<br />F = Lend (a.k.a repo Bid price)<br />G = Borrow (a.k.a. Repo Offer price)
+|-
+| style="text-decoration:underline; color:#00E;" | TransactTime
+| UTCTimestamp
+| ✓
+| Time this order request was initiated/released by the trader or trading system.
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | OrderQtyData
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | Insert here the set of "OrderQtyData" fields defined in "Common Components of Application Messages"<br />Note: OrderQty = CumQty + LeavesQty (see exceptions above)
+|-
+| style="text-decoration:underline; color:#00E;" | OrderQty
+| Qty
+| 
+| Effectively required
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| Unessential freeform field to post information
+|}
 
 
 === Order Cancel Request Reject ===
