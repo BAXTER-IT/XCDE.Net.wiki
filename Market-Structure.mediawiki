@@ -1,7 +1,8 @@
 __NOTOC__
 
 XCDE Sessions follow the Foreign Exchange global standard for Start and End-of-Day locked to 5pm New York time (always local time, summer and winter).
-The Repo Instruments offered, ID = Intra-day, ON = Overnight, TOD-TOM = Today-Tomorrow for week-ends only and 1w = 1 week, 2w = 2 weeks are maturing on the 5pm New York datelines as follows.
+The Repo Instrument Far_Legs listed on SWAP/Lend, ID = Intra-day, ON = Overnight, TOD-TOM = Today-Tomorrow for week-ends only and 1w = 1 week, 2w = 2 weeks are maturing on the 5pm New York datelines of their Maturity Date as follows.
+
 
 {| class="wikitable" 
 |-
@@ -30,7 +31,9 @@ The Repo Instruments offered, ID = Intra-day, ON = Overnight, TOD-TOM = Today-To
 | style="font-weight:normal;" | Mon 5pm
 |}
 
-Note that ON (Overnight) on Fridays are a 3-day Repo spanning over the week-end, so is ID = Intraday at any point after Friday 5pm.
+Note that to minimise operations work during week-ends like in FX, ON Repo (Overnight) on Fridays are 3-day Repo spanning over the week-end. An ID Repo traded on Saturday will have its Far_Leg maturing on Monday at 5pm NY.
+To clarify the "session" concept, make a TradingSessionListRequest REST call to this EndPoint and receive the current and future Sessions you can trade. The Instrument definition (next chapter) will refer to MaturityDate corresponding to these Sessions.
+
 
 === Trading Session List Request ===
 
