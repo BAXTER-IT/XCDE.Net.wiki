@@ -20,6 +20,6 @@
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Cancelling-Orders#order-cancel-request Order Cancel Request]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Cancelling-Orders#order-cancel-request-reject Order Cancel Reject]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Execution-and-Order-Status Execution and Order Status]
-#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Execution-and-Order-Status#order-satus-request Order Status Request]
+#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Execution-and-Order-Status#Execution-report Execution Report]
 #* ExecutionAcknowledgement
 #* DontKnowTrade
