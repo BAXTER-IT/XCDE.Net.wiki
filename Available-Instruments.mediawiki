@@ -1,5 +1,5 @@
 This chapter explains how to get a list of tradable intruments in SWAP/Lend. By making a call to this EndPoint, you will be able to filtered the list of available Instruments to the topics of interest.
-A useful filter is to specify the "underlying" Instruments of interest e.g. "list of all Instruments with BTC/EUR as Underlying. another useful filter is the tenor of interest, specifying the "SecurityGroup" like ID = Intra-day to receive all the Intra-day Repo tradeable Instruments.
+A useful filter is to specify the "underlying" Instruments of interest e.g. "list of all Instruments with BTC/EUR as Underlying". another useful filter is the tenor of interest, specifying the "SecurityGroup" like ID = Intra-day to receive all the Intra-day Repo tradeable Instruments.
 Combinations of filters are possible, so it might be best to start with a raw list and refine with a second, curated call.
 
 
