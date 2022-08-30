@@ -32,7 +32,7 @@ The Repo Instrument Far_Legs listed on SWAP/Lend, ID = Intra-day, ON = Overnight
 |}
 
 Note that to minimise operations work during week-ends like in FX, ON Repo (Overnight) on Fridays are 3-day Repo spanning over the week-end. An ID Repo traded on Saturday will have its Far_Leg maturing on Monday at 5pm NY.
-To clarify the "session" concept, make a TradingSessionListRequest REST call to this EndPoint and receive the current and future Sessions you can trade. The Instrument definition (next chapter) will refer to MaturityDate corresponding to these Sessions.
+To clarify the "session" concept, make a TradingSessionListRequest REST call to this EndPoint and receive the current and future Sessions you can trade. The active Instruments in each Session will be listed (next chapter) when filtering using the current session.
 
 
 === Trading Session List Request ===
@@ -40,7 +40,6 @@ To clarify the "session" concept, make a TradingSessionListRequest REST call to 
 Use this REST call to get details about the current and a few upcoming trading sessions available in SWAP/Lend.
 
 API Key Permission: Read
-
 GET /API/swaplend/marketstructure/TradSessListReq
 
 
