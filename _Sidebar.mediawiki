@@ -1,6 +1,6 @@
 [https://github.com/BAXTER-IT/XCDE.Net/wiki SWAP/Lend ☴ Instant Repo trading  REST/Websocket Specification]
 
-# [https://github.com/BAXTER-IT/XCDE.Net/wiki/Trading-Sessions Market Structure]
+# [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Structure Market Structure]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Structure#trading-session-list-request Trading Session List Request]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Structure#trading-session-list Trading Session List]
 
