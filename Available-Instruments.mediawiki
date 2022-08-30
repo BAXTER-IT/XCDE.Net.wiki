@@ -127,7 +127,7 @@ Request parameters
 
 The Security List message is the response to the Security List Request GET message. It returns the list of Instruments that matches the criteria you specified in the request.
 
-API Key Permission: Read
+API Key Permission: Read<br>
 GET /API/swaplend/marketstructure/TradSessListReq
 
 Request parameters
