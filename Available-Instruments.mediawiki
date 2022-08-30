@@ -127,6 +127,10 @@ Request parameters
 
 The Security List message is the response to the Security List Request GET message. It returns the list of securities that matches the criteria you specified in the request.
 
+API Key Permission: Read
+GET /API/swaplend/marketstructure/TradSessListReq
+
+Request parameters
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
@@ -400,3 +404,4 @@ The Security List message is the response to the Security List Request GET messa
 | 
 | Comment, instructions, or other identifying information.
 |}
+
