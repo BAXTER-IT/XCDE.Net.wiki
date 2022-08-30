@@ -9,7 +9,7 @@ The currency pairs, tenors and delivery details about instruments are returned s
 
 The Security List Request returns a list of Instruments that match one or more criteria as filters to the request.
 
-API Key Permission: Read
+API Key Permission: Read<br>
 GET /API/swaplend/marketstructure/TradSessListReq
 
 Request parameters
