@@ -1,0 +1,401 @@
+
+
+
+=== Order Satus Request ===
+
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| colspan="4" | 
+|-
+| style="text-decoration:underline; color:#00E;" | OrderID
+| String
+| 
+| Identifyer as provided by XCDE in most recent ExecReport
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdID
+| String
+| 
+| User generated Unique identifier of this status request
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdLinkID
+| String
+| 
+| In case of grouping of Orders e.g. with OCAO
+|-
+| style="text-decoration:underline; color:#00E;" | OrdStatusReqID
+| String
+| 
+| User generated, to uniquely identify this Status Request message. Echoed back on Execution Report if provided.
+|-
+| style="text-decoration:underline; color:#00E;" | Account
+| String
+| 
+| User account as defined by XCDE
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | Instrument
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/USD-1w-R effectively required
+|-
+| style="text-decoration:underline; color:#00E;" | Side
+| Char
+| ✓
+| Identifies Near_Leg direction for Base currency.<br />F = Lend (a.k.a repo Bid price)<br />G = Borrow (a.k.a. Repo Offer price)
+|}
+
+
+=== Execution Report ===
+
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! Field Name
+! style="text-decoration:underline; color:#00E;" | Format
+! Req'd
+! Comments
+|-
+| style="text-decoration:underline; color:#00E;" | MsgType
+| style="text-decoration:underline; color:#00E;" | String
+| ✓
+| Identifies the message type
+|-
+| style="text-decoration:underline; color:#00E;" | MsgSeqNum
+| style="text-decoration:underline; color:#00E;" | SeqNum
+| ✓
+| User generated incremental number to allow receiver to identify possible message gaps
+|-
+| style="text-decoration:underline; color:#00E;" | SendingTime
+| style="text-decoration:underline; color:#00E;" | UTCTimestamp
+| ✓
+| Time of sending this message
+|-
+| colspan="4" | 
+|-
+| style="text-decoration:underline; color:#00E;" | OrderID
+| String
+| 
+| Provided by XCDE for this ExecReport
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdID
+| String
+| ✓
+| User generated Unique identifier of the order reffered to by this report
+|-
+| style="text-decoration:underline; color:#00E;" | OrigClOrdID
+| String
+| 
+| ClOrdID (11) of the User’s previous order message (NOT the initial order of the day), used to identify the order in cancel and cancel/replace requests.
+|-
+| style="text-decoration:underline; color:#00E;" | ClOrdLinkID
+| String
+| 
+| In case of grouping of Orders e.g. with OCAO
+|-
+| style="text-decoration:underline; color:#00E;" | OrdStatusReqID
+| String
+| 
+| Echoes the User assigned ID of an Order Status Request message.
+|-
+| style="text-decoration:underline; color:#00E;" | TrdMatchID
+| String
+| 
+| Identifier assigned by XCDE’s matching system (would be same for both sides of a trade)
+|-
+| style="text-decoration:underline; color:#00E;" | ExecID
+| String
+| ✓
+| Unique identifier of this execution message as assigned by XCDE
+|-
+| style="text-decoration:underline; color:#00E;" | ExecType
+| Char
+| ✓
+| Describes the purpose of the execution report. Supported values:<br />4 = Canceled<br />5 = Replaced<br />8 = Rejected<br />C = Expired<br />F = Trade (partial fill or fill)<br />I = Order Status
+|-
+| style="text-decoration:underline; color:#00E;" | OrdStatus
+| Char
+| ✓
+| Current state of the Order. Possible values:<br />1 =Partially filled<br />2 = Filled<br />4 = Canceled<br />8 = Rejected<br />C = Expired
+|-
+| style="text-decoration:underline; color:#00E;" | OrdRejReason
+| Int
+| 
+| For optional use with ExecType = 8 (Rejected) when Order placement is rejected:<br />1 = Unknown symbol<br />3 = Order exceeds limit<br />5 = Unknown order<br />6 = Duplicate Order (e.g. dupe ClOrdID)<br />11 = Unsupported order characteristic<br />13 = Incorrect quantity<br />15 = Unknown account(s)<br />18 = Invalid price increment<br />99 = Other
+|-
+| style="text-decoration:underline; color:#00E;" | Account
+| String
+| 
+| User account as defined by XCDE
+|-
+| style="text-decoration:underline; color:#00E;" | AllocID
+| String
+| 
+| Echoes the User’s AllocID
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | Instrument
+| 
+| style="font-weight:normal;" | ✓
+| style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Symbol
+| String
+| 
+| BTC/EUR-2w-R
+|-
+| style="text-decoration:underline; color:#00E;" | Side
+| Char
+| ✓
+| Identifies Near_Leg direction for Base currency.<br />F = Lend (a.k.a repo Bid price)<br />G = Borrow (a.k.a. Repo Offer price)
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | OrderQtyData
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | OrderQty
+| Qty
+| 
+| Effectively required
+|-
+| style="text-decoration:underline; color:#00E;" | Price
+| Price
+| 
+| Echoed if specified on the order
+|-
+| style="text-decoration:underline; color:#00E;" | TimeInForce
+| Char
+| 
+| Echoes the User’s intruction, supported:<br />0 =Day (or session)<br />1 =Good Till Cancel (GTC)<br />3 =Immediate Or Cancel (IOC)<br />4 =Fill Or Kill (FOK)<br />6 =Good Till Date (GTD)
+|-
+| style="text-decoration:underline; color:#00E;" | ExpireDate
+| LocalMktDate
+| 
+| Echoes the User’s intruction
+|-
+| style="text-decoration:underline; color:#00E;" | ExpireTime
+| UTCTimestamp
+| 
+| Echoes the User’s intruction
+|-
+| style="text-decoration:underline; color:#00E;" | ExecInst
+| Char
+| 
+| Echoes the User’s intruction if provided (G = All or none only).
+|-
+| style="text-decoration:underline; color:#00E;" | LastQty
+| Qty
+| 
+| Quantity bought/sold if this is a (last) fill.
+|-
+| style="text-decoration:underline; color:#00E;" | LastPx
+| Price
+| 
+| Price of this (last) fill. This is the Repo traded price (Spread)
+|-
+| style="text-decoration:underline; color:#00E;" | LastSpotRate
+| Price
+| 
+| Reference XCDE Spot rate at the time of the fill
+|-
+| style="text-decoration:underline; color:#00E;" | TradingSessionID
+| String
+| 
+| 202220826
+|-
+| style="text-decoration:underline; color:#00E;" | LeavesQty
+| Qty
+| ✓
+| Remaining quantity if this is a partially filled Order.<br />If OrdStatus = Canceled, Expired, or Rejected (in which case the order is no longer active) then LeavesQty will be 0. In all other cases, LeavesQty = OrderQty - CumQty.
+|-
+| style="text-decoration:underline; color:#00E;" | CumQty
+| Qty
+| ✓
+| Total executed quantity for the chain of this order.
+|-
+| style="text-decoration:underline; color:#00E;" | TradeDate
+| LocalMktDate
+| 
+| Used when reporting other than current day trades, NY local time
+|-
+| style="text-decoration:underline; color:#00E;" | TransactTime
+| UTCTimestamp
+| 
+| Timestamp of the event this message is about
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | CommissionData
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | 
+|-
+| style="text-decoration:underline; color:#00E;" | Commission
+| Amt
+| 
+| 1.25
+|-
+| style="text-decoration:underline; color:#00E;" | CommType
+| Char
+| 
+| 3 = Absolute (total monetary amount)
+|-
+| style="text-decoration:underline; color:#00E;" | CommCurrency
+| Currency
+| 
+| Generally USD or currency agreed with User
+|-
+| style="text-decoration:underline; color:#00E;" | MinQty
+| Qty
+| 
+| Relays User instruction
+|-
+| style="text-decoration:underline; color:#00E;" | MatchIncrement
+| Qty
+| 
+| Relays User instruction
+|-
+| style="text-decoration:underline; color:#00E;" | Text
+| String
+| 
+| Unessential freeform field to post information
+|-
+| style="text-decoration:underline; color:#00E;" | PriceImprovement
+| PriceOffset
+| 
+| 0.15 (example) If any
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | InstrmtLegExecGrp
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | Number of legs<br />Identifies a Multi-leg Execution if present and non-zero.
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoLegs
+| NuminGroup
+| 
+| Will be always 2 for Repo
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | InstrumentLeg
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | Effectively required
+|-
+| style="text-decoration:underline; color:#00E;" | LegSymbol
+| String
+| 
+| BTC/USD-SPOT
+|-
+| style="text-decoration:underline; color:#00E;" | LegMaturityDate
+| LocalMktDate
+| 
+| 20220826 (example) Date of Settlement of the leg
+|-
+| style="text-decoration:underline; color:#00E;" | LegMaturityTime
+| TZTimeOnly
+| 
+| 17:00-05 Time of Settlement local NY only if leg is not CASH
+|-
+| style="text-decoration:underline; color:#00E;" | LegSecurityDesc
+| String
+| 
+| BTC/USD Spot
+|-
+| style="text-decoration:underline; color:#00E;" | LegSide
+| Char
+| 
+| E.g. 1 = BUY
+|-
+| style="text-decoration:underline; color:#00E;" | LegAllocID
+| String
+| 
+| Echo the User’s LegAllocID
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | LegPreAllocGrp
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | 
+|-
+| style="font-weight:bold; text-decoration:underline; color:#00E;" | NoLegAllocs
+| NumInGroup
+| 
+| 
+|-
+| style="text-decoration:underline; color:#00E;" | LegAllocAccount
+| String
+| 
+| User defined Allocation destination, previously whitelisted
+|-
+| style="text-decoration:underline; color:#00E;" | LegSettlType
+| Char
+| 
+| For Intra-day the Near_Leg is 1 = Cash, the Far_Leg is 0 = Spot (5pm NY)<br />0 = Regular / Spot<br />1 = Cash<br />2 = Next Day
+|-
+| style="text-decoration:underline; color:#00E;" | LegSettlDate
+| LocalMktDate
+| 
+| If not defined by LegSettleType
+|-
+| style="text-decoration:underline; color:#00E;" | LegLastPx
+| Price
+| 
+| Execution price of this leg of the Repo
+|-
+| style="text-decoration:underline; color:#00E;" | LegSettlCurrency
+| Currency
+| 
+| To indicate preference for USD value in Stablecoins
+|-
+| style="text-decoration:underline; color:#00E;" | LegLastQty
+| Qty
+| 
+| Quantity of this Leg execution
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | MiscFeesGrp
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | Required if any miscellaneous fees are reported.
+|- style="font-weight:bold;"
+| style="text-decoration:underline; color:#00E;" | NoMiscFees
+| 
+| style="font-weight:normal;" | 
+| style="font-weight:normal;" | Indicates number of repeating entries.
+|-
+| style="text-decoration:underline; color:#00E;" | MiscFeeAmt
+| Amt
+| 
+| Fee amount
+|-
+| style="text-decoration:underline; color:#00E;" | MiscFeeCurr
+| Currency
+| 
+| Fee currency e.g. USD
+|-
+| style="text-decoration:underline; color:#00E;" | MiscFeeType
+| String
+| 
+| 4 = Exchange Fee
+|}
+
+
