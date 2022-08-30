@@ -12,7 +12,7 @@
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data#market-data-request Market Data Request]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data#market-data-request-reject Market Data Request Reject]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data-2#market-data-snapshot-full-refresh Market Data Snapshot Ful lRefresh]
-#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data-2#market-data-incremental-refresh Market Data Incrementa lRefresh]
+#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Market-Data-2#market-data-incremental-refresh Market Data Incremental Refresh]
 
 # [https://github.com/BAXTER-IT/XCDE.Net/wiki/Placing-Orders Orders]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Orders#new-order-multileg New Order Multileg]
