@@ -19,7 +19,7 @@
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Orders#multileg-order-cancel-replace Multileg Order Cancel-Replace]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Cancelling-Orders#order-cancel-request Order Cancel Request]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Cancelling-Orders#order-cancel-request-reject Order Cancel Reject]
-#* ExecutionReport
+#* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Execution-and-Order-Status Execution and Order Status]
 #* [https://github.com/BAXTER-IT/XCDE.Net/wiki/Execution-and-Order-Status#order-satus-request Order Status Request]
 #* ExecutionAcknowledgement
 #* DontKnowTrade
