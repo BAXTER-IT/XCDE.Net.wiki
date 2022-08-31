@@ -1,5 +1,26 @@
 
 
+=== Market Data Request ===
+
+XCDE transmits real-time Market Data information via '''Websocket''' on a subscription basis. A Market Data Request can be tailored to return specific instruments and fields.
+Successful requests will return a Snapshot or a Stream of messages containing one or more Market Data Entries.
+
+The SWAP/Lend Orderbook can provide Top-of-book or Full-book information. For a full book, the Bid and Offer side may have several Market Data entries representing an aggregate of Orders at each price tier (Aggregated book).
+
+The Market Data "SubscriptionRequestType" = 1 (Snapshot + Updates) should be used to provide an initial snapshot followed by continuous updates until the User decides to "unsbscripe" or disconnect.
+
+In case of an empty book, no bids or asks will be returned in a given instrument.
+A Snapshot Full Refresh Message will return an an MDEntryType = “J” (Null Market).
+
+Some conditions can cause the book to look crossed. Such conditions include quantity conditions as All-Or-None (AON), MinQty and MatchIncement not met.
+
+While it is possible to specify many parameters in a request, XCDE may not support all of them. A Market Data Request Reject will be sent in response to a request that cannot be honored.
+
+
+The Market Data Request message format is as follows:
+
+
+
 
 === Market Data Request ===
 
