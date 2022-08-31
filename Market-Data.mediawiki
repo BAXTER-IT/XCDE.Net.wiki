@@ -17,8 +17,10 @@ Some conditions can cause the book to look crossed. Such conditions include quan
 While it is possible to specify many parameters in a request, XCDE may not support all of them. A Market Data Request Reject will be sent in response to a request that cannot be honored.
 
 
-The Market Data Request message format is as follows:
+API Key Permission: Read<br>
+GET /API/swaplend/marketdata/MarketDataRequest
 
+Request parameters:
 
 
 {| class="wikitable" 
