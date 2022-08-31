@@ -21,9 +21,6 @@ The Market Data Request message format is as follows:
 
 
 
-
-=== Market Data Request ===
-
 {| class="wikitable" 
 |- style="font-weight:bold;"
 ! Field Name
