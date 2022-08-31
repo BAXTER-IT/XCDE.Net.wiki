@@ -11,7 +11,10 @@ Upon XCDE system restart, the data flow will always begin with a snapshot of eac
 
 When connecting to a streaming data feed, or after a loss of data, Users should process Snapshot messages to recover their orderbook. Once recovered, Users can ignore snapshots that have RefreshIndicator = N. If RefreshIndicator = Y then the User should discard their data and replace it with the information in the Snapshot message.
 
+API Key Permission: Read<br>
+GET /API/swaplend/marketdata/MarketDataSnapshotFullRefresh
 
+Request parameters
 
 
 {| class="wikitable" 
