@@ -1,7 +1,18 @@
 
 
-
 === Market Data Snapshot Full Refresh ===
+
+The Snapshot request will return only one set of data without further updates. It can be used to receive 2-sided orderbooks, trades, highs, lows or any combination of these.
+
+Market Data Snapshot Full Refresh messages will contains the entirety of the data requested for that instrument.
+
+Receiving Market Data in a streaming sesison (using Incremental Refresh messages) can creates an issue with lost packets. The Market Data Snapshot Full Refresh message is ideal to resync periodically the state of your local book.
+Upon XCDE system restart, the data flow will always begin with a snapshot of each instrument.
+
+When connecting to a streaming data feed, or after a loss of data, Users should process Snapshot messages to recover their orderbook. Once recovered, Users can ignore snapshots that have RefreshIndicator = N. If RefreshIndicator = Y then the User should discard their data and replace it with the information in the Snapshot message.
+
+
+
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
