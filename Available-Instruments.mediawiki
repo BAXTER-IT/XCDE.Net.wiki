@@ -3,7 +3,7 @@ A useful filter is to specify the "underlying" Instruments of interest e.g. "lis
 Combinations of filters are possible, so it might be best to start with a raw list and refine with a second, curated call.
 
 
-The currency pairs, tenors and delivery details about instruments are returned synchronously for a properly formed REST request.
+The currency pairs, tenors and delivery details about instruments are returned synchronously for a properly formed '''REST''' request.
 
 === Security List Request ===
 
