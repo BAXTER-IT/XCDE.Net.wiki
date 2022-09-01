@@ -103,7 +103,7 @@ The ExecutionReport is also used to accept CancelRequest and cancel/replace requ
 | style="text-decoration:underline; color:#00E;" | SendingTime
 | style="text-decoration:underline; color:#00E;" | UTCTimestamp
 | ✓
-| Time of sending this message
+| 8 = ExecutionReport
 |-
 | colspan="4" | 
 |-
