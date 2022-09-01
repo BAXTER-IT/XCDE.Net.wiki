@@ -14,6 +14,7 @@ Near_Legs are fixed at the time of trading as close to the current underlying Sp
 
 This document illustrates how Users can connect via API to trade our Cleared Repo Instruments (both the classic and the '''new Intra-day''').
 XCDE has leveraged its experience with the FIX protocol to produce a novel REST/Websocket implementation using JSON formatted messages that generally adhere to the FIX format and workflow.
+If you are interested to learn about the FIX protocol syntax and message formats we have used, the FIX Protocol 5.0_SP2 specification can be browsed here [FIXimate](https://fiximate.fixtrading.org/legacy/index.html).
 
 
 SWAP/Lend maintains a list of multileg tradeable Instruments. XCDE will provide a list of instruments in response to a properly formatted "SecurityListRequest" to its API. The SessionListRequest message will return a list and descriptions of the "Sessions" that XDCE operates: start and end times, trading models, week-ends etc.
