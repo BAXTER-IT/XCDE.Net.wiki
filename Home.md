@@ -9,7 +9,7 @@ For the first two years of operation, the platform listed mostly overnight (ON) 
 Near_Legs are fixed at the time of trading as close to the current underlying Spot as possible, Far_Legs price are calculated as Near_Leg plus the traded Price.
 
 
- => XCDE is now introducing an Intra-day Instrument to allow near real-time '''borrowing''' of assets in the same fashion as FX Swaps or Equities/Fixed-income Repo Instruments.
+> => XCDE is now introducing an Intra-day Instrument to allow near real-time '''borrowing''' of assets in the same fashion as FX Swaps or Equities/Fixed-income Repo Instruments.
 
 
 This document illustrates how Users can connect via API to trade our Cleared Repo Instruments (both the classic and the '''new Intra-day''').
