@@ -413,6 +413,8 @@ The ExecutionReport is also used to accept CancelRequest and cancel/replace requ
 
 === Order Satus Request ===
 
+When a User wants to ascertain the status of one of his Orders, he sends an OrderStatusRequest and XCDE will return with an ExecutionReport describing the status of that Order.
+
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
