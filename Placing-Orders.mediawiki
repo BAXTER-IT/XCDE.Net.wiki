@@ -34,7 +34,7 @@ The simple ExecutionReport message (MsgType=8) is send by XCDE to provide Repo O
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| AB
+| AB = NewOrderMultileg
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
