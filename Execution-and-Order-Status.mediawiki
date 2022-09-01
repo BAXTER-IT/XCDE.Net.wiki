@@ -1,7 +1,6 @@
 
 === Execution Report ===
 
-To accept CancelRequest and cancel/replace request messages, XCDE will send an ExecutionReport message.
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
