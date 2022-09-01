@@ -93,7 +93,7 @@ The ExecutionReport is also used to accept CancelRequest and cancel/replace requ
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| Identifies the message type
+| 8 = ExecutionReport
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
@@ -103,7 +103,7 @@ The ExecutionReport is also used to accept CancelRequest and cancel/replace requ
 | style="text-decoration:underline; color:#00E;" | SendingTime
 | style="text-decoration:underline; color:#00E;" | UTCTimestamp
 | ✓
-| 8 = ExecutionReport
+| UTC Time of message transmission
 |-
 | colspan="4" | 
 |-
