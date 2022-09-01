@@ -17,9 +17,6 @@ The Far_Leg direction is SELL; the Near_Leg is BUY
 Order Modification
 Use the MultilegOrderCancelReplaceRequest message (a.k.a MultilegOrder Modification Request) (MsgType=AC) to modify Repo Orders.
 
-Order Cancellation
-Repo Orders are canceled using the simple OrderCancelRequest message (MsgType = F). The entire multileg order is cancelled by OrderID (tag #37) or ClOrdID (tag# 11).
-
 Execution Reports
 The simple ExecutionReport message (MsgType=8) is send by XCDE to provide Repo Order statuses and fills.
 
@@ -234,6 +231,9 @@ The simple ExecutionReport message (MsgType=8) is send by XCDE to provide Repo O
 
 
 === Multileg Order Cancel-Replace ===
+
+Order Cancellation
+Repo Orders are canceled using the simple OrderCancelRequest message (MsgType = F). The entire multileg order is cancelled by OrderID (tag #37) or ClOrdID (tag# 11).
 
 
 {| class="wikitable" 
