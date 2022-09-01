@@ -13,7 +13,7 @@
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| Identifies the message type
+| F = OrderCancelRequest
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
