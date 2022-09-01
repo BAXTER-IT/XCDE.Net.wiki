@@ -246,7 +246,7 @@ Repo Orders are canceled using the simple OrderCancelRequest message (MsgType = 
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| AC
+| AC = MultilegOrderCancelReplace
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
