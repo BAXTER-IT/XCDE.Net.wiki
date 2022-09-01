@@ -426,7 +426,7 @@ When a User wants to ascertain the status of one of his Orders, he sends an Orde
 | style="text-decoration:underline; color:#00E;" | MsgType
 | style="text-decoration:underline; color:#00E;" | String
 | ✓
-| Identifies the message type
+| H = OrderStatusRequest
 |-
 | style="text-decoration:underline; color:#00E;" | MsgSeqNum
 | style="text-decoration:underline; color:#00E;" | SeqNum
