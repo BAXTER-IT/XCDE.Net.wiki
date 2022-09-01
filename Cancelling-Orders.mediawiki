@@ -94,6 +94,11 @@ To cancel a Repo Order, use the simple OrderCancelRequest message (MsgType = F).
 
 === Order Cancel Request Reject ===
 
+XCDE will respond with an OrderCancelReject message when it received a Cancel Request or a cancel/replace request message which cannot be honored.
+Requests to change price or decrease quantity of an Order are possible only when an outstanding quantity exists. Filled orders cannot be changed (i.e quantity reduced or price change).
+
+When rejecting a Cancel/Replace Request (or Cancel Request), the Cancel Reject message will provide the ClOrdID which was specified on the Cancel/Replace Request (or Cancel Request) message for identification, and the OrigClOrdId should be that of the last accepted Order message (except in the case of CxlRejReason = “Unknown Order”.
+
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
