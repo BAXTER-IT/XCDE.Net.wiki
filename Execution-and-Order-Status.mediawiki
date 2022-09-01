@@ -2,6 +2,10 @@
 === Execution Report ===
 
 
+
+
+The ExecutionReport is also used to accept CancelRequest and cancel/replace request messages
+
 {| class="wikitable" 
 |- style="font-weight:bold;"
 ! Field Name
