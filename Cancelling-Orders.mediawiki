@@ -3,6 +3,9 @@
 
 === Order Cancel Request ===
 
+Order Cancellation
+To cancel a Repo Order, use the simple OrderCancelRequest message (MsgType = F). The entire multileg order is cancelled by OrderID (tag #37) or ClOrdID (tag# 11).
+
 {| class="wikitable" 
 |- style="font-weight:bold;"
 ! Field Name
