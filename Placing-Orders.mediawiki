@@ -11,7 +11,7 @@ Repo Orders on SWAP/Lend are placed using the '''Spread''' PriceType: sum of the
 · If Side = G, this means '''Borrowing''' the Base Asset (a.k.a "selling" the Repo).
 The Far_Leg direction is SELL; the Near_Leg is BUY
 
-=> The Repo "price" is always that of the Far_Leg minus that of the Near_Leg.
+ => The Repo "price" is always that of the Far_Leg minus that of the Near_Leg.
 This is supported by the Price (44) tag and the PriceType (423) = Spread.
 
 
